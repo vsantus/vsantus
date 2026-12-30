@@ -27,6 +27,6 @@ Ecossistema reutilizável de agentes de IA especializados para engenharia de sof
 
 **Testes e qualidade:** Jest, React Testing Library, Vitest, Cypress, Playwright, Jasmine, Karma
 
-**Ferramentas e entrega:** Git, GitLab CI/CD, Azure DevOps, GitHub Actions, Figma, PostHog, GA4, New Relic, Datadog
+**Ferramentas e entrega:** Git, GitLab CI/CD, Azure DevOps, GitHub Actions, Docker, Figma, PostHog, GA4, New Relic, Datadog
 
 **IA aplicada:** Claude, Codex, MCP, agentes especializados
