@@ -2,14 +2,14 @@
 
 # Olá, eu sou o Vinicius Santos
 
-### Desenvolvedor Front-end | React • Next.js • TypeScript • Angular • IA aplicada
+### Desenvolvedor Full-stack | React • Next.js • TypeScript • Node.js • NestJS • IA aplicada
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vsantus/)
 [![Email](https://img.shields.io/badge/Email-viniciusantosd.abreu%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:viniciusantosd.abreu@gmail.com)
 
 </div>
 
-Sou desenvolvedor Front-end com mais de 5 anos de experiência em React, Next.js, TypeScript e Angular, com atuação em plataforma multicloud, plataformas financeiras e solução jurídica com IA (LLM).
+Sou desenvolvedor Full-stack com mais de 5 anos de experiência em React, Next.js, TypeScript e Angular, com atuação em plataforma multicloud, plataformas financeiras e solução jurídica com IA (LLM).
 
 Meus diferenciais são Design System e componentização reutilizável, gerenciamento de estado e cache com TanStack Query, Redux e Zustand, testes automatizados com Jest, React Testing Library, Cypress e Playwright, e arquitetura de microfrontends em monorepo. Utilizo IA aplicada ao desenvolvimento no dia a dia, com Claude e Codex.
 
